@@ -1,0 +1,29 @@
+version: "3.9"
+
+services: 
+  db:
+    image: postgres:16
+    container_name: ifsi_postgres
+    restart: unless-stopped
+    env_file:
+    - ./.env
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      # Données persistantes
+      - pgdata:/var/lib/postgresql/data
+      # Scripts d'init (exécutés SEULEMENT si le volume est vierge)
+      - ./init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-ifsi_user} -d ${POSTGRES_DB:-ifsi_db}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks:
+      - ifsi_net
+
+networks:
+  ifsi_net:
+
+volumes:
+  pgdata:
