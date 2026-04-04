@@ -1,0 +1,21 @@
+.private-layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  background: #f5f7fb;
+}
+
+.private-layout__sidebar {
+  background: #ffffff;
+  border-right: 1px solid #e7edf5;
+}
+
+.private-layout__main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.private-layout__content {
+  padding: 24px;
+}
