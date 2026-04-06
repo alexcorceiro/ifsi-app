@@ -1,0 +1,125 @@
+.navbar {
+  height: 72px;
+  background: #ffffff;
+  border-bottom: 1px solid #e7edf5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  gap: 20px;
+}
+
+.navbar__search {
+  flex: 1;
+  max-width: 460px;
+}
+
+.navbar__search input {
+  width: 100%;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: #f2f5fa;
+  padding: 0 16px;
+  outline: none;
+  color: #22304a;
+  font-size: 0.95rem;
+}
+
+.navbar__search input::placeholder {
+  color: #8b97ab;
+}
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar__due-btn {
+  height: 40px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 999px;
+  background: #eaf2fe;
+  color: #2d74da;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.navbar__icon-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: #f2f5fa;
+  color: #42526b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.navbar__profile-box {
+  display: flex;
+  align-items: center;
+}
+
+.navbar__profile-trigger {
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.navbar__profile-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.15;
+}
+
+.navbar__profile-text strong {
+  font-size: 0.92rem;
+  color: #1d2940;
+  font-weight: 700;
+}
+
+.navbar__profile-text span {
+  font-size: 0.76rem;
+  color: #8b97ab;
+}
+
+.navbar__avatar-button {
+  padding: 0 !important;
+}
+
+.navbar__menu-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+}
+
+.navbar__menu-user {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.navbar__menu-user strong {
+  font-size: 0.92rem;
+  color: #1d2940;
+}
+
+.navbar__menu-user span {
+  margin-top: 2px;
+  font-size: 0.78rem;
+  color: #8b97ab;
+}
